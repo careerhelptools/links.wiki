@@ -10,6 +10,8 @@ Thinking about a career change? Need some help on making those critical decision
 # TOOLS
 
 Below are also some great tools to help you make that transition:
+* Career Wizard - Balance your life goals with your career goals for sustainable change
+* Career Builder - Plan, track and execute change your way 
 * Career Finder - match up your needs and values to potential roles in a new career or industry 
 * Interview Workouts - Prepare for relevant, tricky and common interview questions, using the power of data insights. 1000+ available questions 
 * Strengths - Know when you are at your best and when you are not 
