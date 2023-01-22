@@ -1,5 +1,6 @@
 Thinking about a career change? Need some help on making those critical decisions? Below are some great resources to get you started.
 
+* [Doing It Your Way - Finding a Career Transition Path That Suits and Works for You](https://www.endorsesheet.com/blog/doing-it-your-way)
 * [Tackling behavioural job interviews with data](https://www.endorsesheet.com/blog/tackling-behavioural-job-interviews-with-data)
 * [Maximising Interview Opportunities for Career Changers](https://www.endorsesheet.com/blog/maximising-interview-opportunities-for-career-changers)
 * [How to Guarantee a Great Reference](https://www.endorsesheet.com/blog/how-to-guarantee-a-great-reference)
