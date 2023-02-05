@@ -1,5 +1,7 @@
 Thinking about a career change? Need some help on making those critical decisions? Below are some great resources to get you started.
 
+* [What is the best way to write a resume when switching careers?](https://www.endorsesheet.com/blog/what-is-the-best-way-to-write-a-resume-when-switching-careers)
+* [Career Change for Older Workers](https://www.endorsesheet.com/blog/career-change-for-older-workers)
 * [Doing It Your Way - Finding a Career Transition Path That Suits and Works for You](https://www.endorsesheet.com/blog/doing-it-your-way)
 * [Tackling behavioural job interviews with data](https://www.endorsesheet.com/blog/tackling-behavioural-job-interviews-with-data)
 * [Maximising Interview Opportunities for Career Changers](https://www.endorsesheet.com/blog/maximising-interview-opportunities-for-career-changers)
